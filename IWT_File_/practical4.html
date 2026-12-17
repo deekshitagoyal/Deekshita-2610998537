@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 4 - CSS Types, Selectors and Specificity</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+<header class="top"><h1 class="question"><span>Apply internal and external CSS styles to format the blog page, demonstrating control over presentation.</span> <span>Utilize class selectors, ID selectors, and element selectors to style specific components of the webpage. Demonstrate CSS rule precedence and specificity by combining inline, internal, and external styles in one project.</span></h1><p>Practical 4 (Labs 11–12): CSS Types, Selectors and Specificity</p></header>
+<div class="wrap"><nav class="pager" aria-label="Practicals"><a class="btn" href="practical3.html">Previous practical</a><a class="btn" href="index.html">Home</a><a class="btn" href="practical5.html">Next practical</a></nav>
+<dl class="info"><div><dt>Name</dt><dd>Deekshita Goyal</dd></div><div><dt>Class</dt><dd>CSE AIFT</dd></div><div><dt>Batch</dt><dd>2026–2030</dd></div><div><dt>Roll Number</dt><dd>2610998537</dd></div></dl>
+<h2>Output</h2><iframe src="src/practical4-demo.html" title="Output"></iframe>
+<h2>HTML code</h2><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('c0').textContent);this.textContent='Copied!'">Copy code</button>
+<pre><code id="c0" class="language-xml">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;CSS Styles&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;../css/practical4.css&quot;&gt;
+  &lt;style&gt;
+    /* Internal: element selector; overrides the external h2 colour */
+    h2 { color: #1d3557; }
+    header { border-bottom: 3px solid #c1272d; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+  &lt;h1&gt;My Web Blog&lt;/h1&gt;
+  &lt;nav&gt;&lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt; | &lt;a href=&quot;#topics&quot;&gt;Topics&lt;/a&gt;&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;article id=&quot;about&quot;&gt;
+    &lt;h2&gt;Learning HTML&lt;/h2&gt;
+    &lt;p class=&quot;note&quot;&gt;Class selector (teal)&lt;/p&gt;
+    &lt;p class=&quot;note&quot; id=&quot;special&quot;&gt;ID beats class (purple)&lt;/p&gt;
+    &lt;p class=&quot;note&quot; id=&quot;special2&quot; style=&quot;color: red;&quot;&gt;Inline beats class (red)&lt;/p&gt;
+    &lt;p&gt;HTML gives a web page its structure. Semantic tags make it easier to read and help search engines.&lt;/p&gt;
+    &lt;img src=&quot;../images/blog.svg&quot; alt=&quot;Blog banner&quot; width=&quot;400&quot;&gt;
+  &lt;/article&gt;
+  &lt;section id=&quot;topics&quot;&gt;
+    &lt;h2&gt;Steps to build a page&lt;/h2&gt;
+    &lt;ol&gt;&lt;li&gt;Plan the content&lt;/li&gt;&lt;li&gt;Write the HTML&lt;/li&gt;&lt;li&gt;Test in a browser&lt;/li&gt;&lt;/ol&gt;
+    &lt;h2&gt;Topics&lt;/h2&gt;
+    &lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;li&gt;CSS&lt;/li&gt;&lt;li&gt;JavaScript&lt;/li&gt;&lt;/ul&gt;
+    &lt;p&gt;&lt;a href=&quot;https://developer.mozilla.org/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Visit MDN Web Docs&lt;/a&gt;&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;&lt;p&gt;&amp;copy; 2026 Deekshita Goyal&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h2>css/practical4.css</h2><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('c1').textContent);this.textContent='Copied!'">Copy code</button>
+<pre><code id="c1" class="language-css">/* External stylesheet */
+body { font-family: Arial, sans-serif; background: #f4f6fb; }
+h2 { color: green; }
+.note { color: teal; }
+#special { color: purple; }
+</code></pre>
+<nav class="pager" aria-label="Practicals"><a class="btn" href="practical3.html">Previous practical</a><a class="btn" href="index.html">Home</a><a class="btn" href="practical5.html">Next practical</a></nav>
+</div>
+<footer class="site">Deekshita Goyal | CSE AIFT | Batch 2026–2030 | Roll Number 2610998537</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>if (window.hljs) hljs.highlightAll();</script>
+</body>
+</html>

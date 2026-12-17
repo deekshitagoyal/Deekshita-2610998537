@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effects</title>
+  <style>
+    body { text-align: center; font-family: Arial, sans-serif; }
+    button { padding: 12px 24px; border: 0; background: #1d3557; color: #fff; transition: 0.3s; }
+    button:hover { background: #c1272d; transform: scale(1.15) rotate(-3deg); }
+    button:active { transform: scale(0.95); }
+    .deco::before { content: "\2605 "; color: orange; }
+    .deco::after { content: " \2605"; color: orange; }
+    img { animation: fade 3s infinite alternate; }
+    @keyframes fade { from { opacity: 0.1; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+<h1>CSS Effects</h1>
+<button>Hover or click me</button>
+<p class="deco">Decorated with ::before and ::after</p>
+<img src="../images/blog.svg" alt="Fading banner" width="320">
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 1 - Client–Server Architecture and HTTP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><h1 class="question"><span>Explain Client–Server Architecture and Observation of HTTP Requests and Responses using Browser Developer Tools</span></h1><p>Practical 1 (Labs 1–2): Theory</p></header>
+<div class="wrap"><nav class="pager" aria-label="Practicals"><a class="btn" href="index.html">Home</a><a class="btn" href="practical2.html">Next practical</a></nav>
+<dl class="info"><div><dt>Name</dt><dd>Deekshita Goyal</dd></div><div><dt>Class</dt><dd>CSE AIFT</dd></div><div><dt>Batch</dt><dd>2026–2030</dd></div><div><dt>Roll Number</dt><dd>2610998537</dd></div></dl>
+<p><a class="btn" href="practical1.pdf">Open theory PDF</a></p>
+<h2>1. Client–Server Architecture</h2><p>A client, such as a web browser, requests a resource. A server receives the request, processes it and sends back a response. The two communicate over a network.</p><p>Flow: Client → HTTP request → Server → HTTP response → Client</p><p>Advantages: central data and control, easier updates and scaling. Limitations: the server can be overloaded or become a single point of failure.</p>
+<h2>2. How a page loads</h2><p>The browser reads the URL, uses DNS to find the server IP address, opens a connection (with TLS for HTTPS), sends the request, receives the response and renders the page.</p>
+<h2>3. HTTP Request</h2><p>Parts: request line (method, path, version), headers (Host, User-Agent, Accept) and an optional body.</p><p>Methods: GET reads data, POST submits data, PUT replaces, PATCH partly updates, DELETE removes.</p>
+<h2>4. HTTP Response</h2><p>Parts: status line, headers (such as Content-Type and Content-Length) and body.</p><p>Status classes: 1xx information, 2xx success (200 OK), 3xx redirection (301, 304), 4xx client error (404 Not Found), 5xx server error (500).</p>
+<h2>5. Observing with Developer Tools</h2><ol><li>Open the browser and press F12 (or Ctrl+Shift+I).</li><li>Select the Network tab.</li><li>Enter a website address or reload the page.</li><li>Click a request in the list.</li><li>Under Headers, note the URL, method, status code, request headers and response headers.</li><li>Open Response or Preview to see the returned content, and Timing to see how long it took.</li></ol>
+<h2>Conclusion</h2><p>The browser and server exchange HTTP messages, and Developer Tools let us inspect each request and response.</p>
+<nav class="pager" aria-label="Practicals"><a class="btn" href="index.html">Home</a><a class="btn" href="practical2.html">Next practical</a></nav>
+</div>
+<footer class="site">Deekshita Goyal | CSE AIFT | Batch 2026–2030 | Roll Number 2610998537</footer>
+</body>
+</html>

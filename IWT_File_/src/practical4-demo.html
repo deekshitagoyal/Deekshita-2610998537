@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styles</title>
+  <link rel="stylesheet" href="../css/practical4.css">
+  <style>
+    /* Internal: element selector; overrides the external h2 colour */
+    h2 { color: #1d3557; }
+    header { border-bottom: 3px solid #c1272d; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>My Web Blog</h1>
+  <nav><a href="#about">About</a> | <a href="#topics">Topics</a></nav>
+</header>
+<main>
+  <article id="about">
+    <h2>Learning HTML</h2>
+    <p class="note">Class selector (teal)</p>
+    <p class="note" id="special">ID beats class (purple)</p>
+    <p class="note" id="special2" style="color: red;">Inline beats class (red)</p>
+    <p>HTML gives a web page its structure. Semantic tags make it easier to read and help search engines.</p>
+    <img src="../images/blog.svg" alt="Blog banner" width="400">
+  </article>
+  <section id="topics">
+    <h2>Steps to build a page</h2>
+    <ol><li>Plan the content</li><li>Write the HTML</li><li>Test in a browser</li></ol>
+    <h2>Topics</h2>
+    <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <p><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Visit MDN Web Docs</a></p>
+  </section>
+</main>
+<footer><p>&copy; 2026 Deekshita Goyal</p></footer>
+</body>
+</html>

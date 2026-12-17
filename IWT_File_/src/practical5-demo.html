@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Model</title>
+  <style>
+    body { font-family: Georgia, serif; background: #fdf6ec; color: #222; }
+    h1 { text-align: center; text-transform: uppercase; letter-spacing: 2px; }
+    .box { margin: 20px; padding: 15px; border: 5px solid #1d3557; background: #cfe3f5; }
+    .u { font-size: 1.25rem; font-style: italic; }
+    .px { width: 300px; }
+    .pc { width: 60%; }
+    .em { width: 15em; }
+    .rem { width: 15rem; }
+  </style>
+</head>
+<body>
+<h1>CSS Box Model</h1>
+<div class="box">Content, padding, border and margin</div>
+<div class="box u px">width: 300px (fixed)</div>
+<div class="box u pc">width: 60% (of parent)</div>
+<div class="box u em">width: 15em (of own font size)</div>
+<div class="box u rem">width: 15rem (of root font size)</div>
+</body>
+</html>

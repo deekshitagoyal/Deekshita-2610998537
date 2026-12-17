@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and Products</title>
+  <meta name="description" content="Contact form and product list">
+  <meta name="keywords" content="HTML, form, table">
+  <meta name="author" content="Deekshita Goyal">
+  <link rel="icon" href="../images/favicon.svg">
+</head>
+<body>
+<h1>Contact Us</h1>
+<form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Form submitted successfully!';">
+  <p><label>Name: <input type="text" name="name" required></label></p>
+  <p><label>Email: <input type="email" name="email" required></label></p>
+  <p>Gender:
+    <label><input type="radio" name="gender" value="f"> Female</label>
+    <label><input type="radio" name="gender" value="m"> Male</label>
+    <label><input type="radio" name="gender" value="o"> Other</label></p>
+  <p>Interests:
+    <label><input type="checkbox" name="web"> Web</label>
+    <label><input type="checkbox" name="design"> Design</label></p>
+  <p><label>Course:
+    <select name="course"><option>HTML</option><option>CSS</option><option>JavaScript</option></select></label></p>
+  <p><label>Message:<br><textarea name="message" rows="4" cols="30"></textarea></label></p>
+  <button type="submit">Submit</button>
+  <p id="msg"></p>
+</form>
+<h2>Products</h2>
+<table border="1" cellspacing="4" cellpadding="8">
+  <tr><th>Product</th><th>Category</th><th>Price (Rs.)</th></tr>
+  <tr><td>Notebook</td><td>Stationery</td><td align="right">60</td></tr>
+  <tr><td>Pen Drive</td><td>Electronics</td><td align="right">450</td></tr>
+  <tr><td>Backpack</td><td>Accessories</td><td align="right">900</td></tr>
+</table>
+</body>
+</html>
