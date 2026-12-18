@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 6 - Responsive Flexbox Navigation Bar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+<header class="top"><h1 class="question"><span>Design a responsive navigation bar using Flexbox properties such as justify-content and align-items.</span> <span>Implement media queries to ensure the layout adapts correctly on different screen sizes like mobile and desktop.</span> <span>Apply responsive design techniques using properties like min-width, max-width, and include the viewport meta tag for mobile optimization.</span></h1><p>Practical 6 (Labs 17–20): Responsive Flexbox Navigation Bar</p></header>
+<div class="wrap"><nav class="pager" aria-label="Practicals"><a class="btn" href="practical5.html">Previous practical</a><a class="btn" href="index.html">Home</a><a class="btn" href="practical7.html">Next practical</a></nav>
+<dl class="info"><div><dt>Name</dt><dd>Deekshita Goyal</dd></div><div><dt>Class</dt><dd>CSE AIFT</dd></div><div><dt>Batch</dt><dd>2026–2030</dd></div><div><dt>Roll Number</dt><dd>2610998537</dd></div></dl>
+<h2>Output</h2><iframe src="src/practical6-demo.html" title="Output"></iframe>
+<h2>HTML code</h2><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('c0').textContent);this.textContent='Copied!'">Copy code</button>
+<pre><code id="c0" class="language-xml">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Flexbox Navbar&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 0 20px; background: #1d3557; color: #fff; }
+    ul { display: flex; gap: 20px; list-style: none; padding: 0; }
+    a { color: #fff; text-decoration: none; }
+    main { min-width: 250px; max-width: 700px; margin: auto; padding: 20px; }
+    @media (max-width: 600px) {
+      nav, ul { flex-direction: column; gap: 8px; }
+      nav { padding: 12px; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;nav&gt;
+  &lt;strong&gt;MySite&lt;/strong&gt;
+  &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;About&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;main&gt;&lt;h1&gt;Responsive Layout&lt;/h1&gt;&lt;p&gt;Narrow the window below 600px to see the menu stack.&lt;/p&gt;&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<nav class="pager" aria-label="Practicals"><a class="btn" href="practical5.html">Previous practical</a><a class="btn" href="index.html">Home</a><a class="btn" href="practical7.html">Next practical</a></nav>
+</div>
+<footer class="site">Deekshita Goyal | CSE AIFT | Batch 2026–2030 | Roll Number 2610998537</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>if (window.hljs) hljs.highlightAll();</script>
+</body>
+</html>
